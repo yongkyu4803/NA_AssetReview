@@ -1,0 +1,962 @@
+{
+  "meta": {
+    "sourceYear": 2026,
+    "label": "2026년 국회의원 정기재산공개",
+    "sourceName": "국회공보 제2026-54호(정기재산공개)",
+    "unit": "천원",
+    "notes": "공개 원문을 표 구조로 파싱한 정적 데이터입니다.",
+    "rawRowCount": 6498,
+    "lawmakerRowCount": 5762,
+    "memberCount": 287
+  },
+  "overview": {
+    "totalWealth": 1003392604,
+    "averageWealth": 3496141,
+    "medianWealth": 1775174,
+    "totalNetChange": 61637003,
+    "positiveChangeMembers": 254,
+    "negativeChangeMembers": 33
+  },
+  "categoryDistribution": [
+    {
+      "category": "건물",
+      "amount": 523935193,
+      "count": 1279
+    },
+    {
+      "category": "예금",
+      "amount": 279194198,
+      "count": 1022
+    },
+    {
+      "category": "증권",
+      "amount": 197706896,
+      "count": 384
+    },
+    {
+      "category": "채무",
+      "amount": 136549776,
+      "count": 600
+    },
+    {
+      "category": "토지",
+      "amount": 64227051,
+      "count": 821
+    },
+    {
+      "category": "채권",
+      "amount": 45364910,
+      "count": 123
+    },
+    {
+      "category": "정치자금법에 따른 정치자금의 수입 및 지출을 위한 예금계좌의 예금",
+      "amount": 32659672,
+      "count": 284
+    },
+    {
+      "category": "부동산에 관한 규정이 준용되는 권리와 자동차·건설기계·선박 및 항공기",
+      "amount": 7872534,
+      "count": 471
+    },
+    {
+      "category": "골동품 및 예술품",
+      "amount": 4903200,
+      "count": 28
+    },
+    {
+      "category": "회원권",
+      "amount": 3009355,
+      "count": 42
+    },
+    {
+      "category": "현금",
+      "amount": 1902000,
+      "count": 38
+    },
+    {
+      "category": "합명·합자·유한회사 출자지분",
+      "amount": 799100,
+      "count": 20
+    },
+    {
+      "category": "가상자산",
+      "amount": 526983,
+      "count": 78
+    },
+    {
+      "category": "금 및 백금",
+      "amount": 263553,
+      "count": 9
+    },
+    {
+      "category": "보석류",
+      "amount": 147380,
+      "count": 12
+    }
+  ],
+  "rankings": {
+    "wealth": [
+      {
+        "id": "c4754eca38",
+        "name": "안철수",
+        "amount": 125717363
+      },
+      {
+        "id": "ef6ee180e1",
+        "name": "박덕흠",
+        "amount": 54794521
+      },
+      {
+        "id": "b560e0ff66",
+        "name": "박정",
+        "amount": 37456689
+      },
+      {
+        "id": "1f95be45cb",
+        "name": "고동진",
+        "amount": 37359756
+      },
+      {
+        "id": "36930c0a42",
+        "name": "백종헌",
+        "amount": 31876622
+      },
+      {
+        "id": "57621d614f",
+        "name": "김은혜",
+        "amount": 29436068
+      },
+      {
+        "id": "be924195c0",
+        "name": "서명옥",
+        "amount": 27058628
+      },
+      {
+        "id": "de49667276",
+        "name": "윤상현",
+        "amount": 21800935
+      },
+      {
+        "id": "1429d9ed1a",
+        "name": "최은석",
+        "amount": 11119931
+      },
+      {
+        "id": "8124689388",
+        "name": "양부남",
+        "amount": 8838936
+      },
+      {
+        "id": "c4f87ef692",
+        "name": "정점식",
+        "amount": 8356729
+      },
+      {
+        "id": "cc7f7d22ec",
+        "name": "오세희",
+        "amount": 8109637
+      },
+      {
+        "id": "3a6c08292d",
+        "name": "안상훈",
+        "amount": 7925960
+      },
+      {
+        "id": "89d10c01a4",
+        "name": "나경원",
+        "amount": 7902836
+      },
+      {
+        "id": "fa7e0223ca",
+        "name": "주진우",
+        "amount": 7824081
+      }
+    ],
+    "deposits": [
+      {
+        "id": "1f95be45cb",
+        "name": "고동진",
+        "amount": 11719341,
+        "count": 3
+      },
+      {
+        "id": "8124689388",
+        "name": "양부남",
+        "amount": 10039442,
+        "count": 5
+      },
+      {
+        "id": "b560e0ff66",
+        "name": "박정",
+        "amount": 9416956,
+        "count": 3
+      },
+      {
+        "id": "57621d614f",
+        "name": "김은혜",
+        "amount": 8506287,
+        "count": 3
+      },
+      {
+        "id": "c4754eca38",
+        "name": "안철수",
+        "amount": 7303413,
+        "count": 3
+      },
+      {
+        "id": "1429d9ed1a",
+        "name": "최은석",
+        "amount": 7221865,
+        "count": 3
+      },
+      {
+        "id": "cc7f7d22ec",
+        "name": "오세희",
+        "amount": 6090684,
+        "count": 4
+      },
+      {
+        "id": "ef6ee180e1",
+        "name": "박덕흠",
+        "amount": 6049159,
+        "count": 2
+      },
+      {
+        "id": "36930c0a42",
+        "name": "백종헌",
+        "amount": 4464210,
+        "count": 5
+      },
+      {
+        "id": "de49667276",
+        "name": "윤상현",
+        "amount": 4256339,
+        "count": 3
+      },
+      {
+        "id": "496ca2206b",
+        "name": "이인선",
+        "amount": 3901571,
+        "count": 2
+      },
+      {
+        "id": "239a6e6139",
+        "name": "이건태",
+        "amount": 3867848,
+        "count": 6
+      },
+      {
+        "id": "98895e502d",
+        "name": "김한규",
+        "amount": 3863897,
+        "count": 4
+      },
+      {
+        "id": "22de37839d",
+        "name": "최수진",
+        "amount": 3696978,
+        "count": 5
+      },
+      {
+        "id": "96bc2e4208",
+        "name": "이해민",
+        "amount": 3541642,
+        "count": 4
+      }
+    ],
+    "land": [
+      {
+        "id": "ef6ee180e1",
+        "name": "박덕흠",
+        "amount": 24833007,
+        "count": 38
+      },
+      {
+        "id": "36930c0a42",
+        "name": "백종헌",
+        "amount": 4338330,
+        "count": 9
+      },
+      {
+        "id": "2ebbca68f6",
+        "name": "박정훈",
+        "amount": 2370023,
+        "count": 16
+      },
+      {
+        "id": "fa7e0223ca",
+        "name": "주진우",
+        "amount": 2210929,
+        "count": 10
+      },
+      {
+        "id": "be924195c0",
+        "name": "서명옥",
+        "amount": 2079064,
+        "count": 4
+      },
+      {
+        "id": "12790a4c77",
+        "name": "정동만",
+        "amount": 1209283,
+        "count": 8
+      },
+      {
+        "id": "f21bcc7150",
+        "name": "안도걸",
+        "amount": 1050800,
+        "count": 1
+      },
+      {
+        "id": "806d97444b",
+        "name": "이헌승",
+        "amount": 998010,
+        "count": 17
+      },
+      {
+        "id": "3a6c08292d",
+        "name": "안상훈",
+        "amount": 937409,
+        "count": 3
+      },
+      {
+        "id": "472f521d61",
+        "name": "문정복",
+        "amount": 862173,
+        "count": 1
+      },
+      {
+        "id": "cab6f57688",
+        "name": "이철규",
+        "amount": 846111,
+        "count": 3
+      },
+      {
+        "id": "d659c58f76",
+        "name": "염태영",
+        "amount": 843769,
+        "count": 3
+      },
+      {
+        "id": "e8c4f328c9",
+        "name": "임호선",
+        "amount": 836063,
+        "count": 16
+      },
+      {
+        "id": "96b0b7ff72",
+        "name": "강준현",
+        "amount": 776680,
+        "count": 9
+      },
+      {
+        "id": "6cb49b1c66",
+        "name": "김종양",
+        "amount": 753497,
+        "count": 7
+      }
+    ],
+    "debt": [
+      {
+        "id": "b560e0ff66",
+        "name": "박정",
+        "amount": 9038928,
+        "count": 2
+      },
+      {
+        "id": "be924195c0",
+        "name": "서명옥",
+        "amount": 6630000,
+        "count": 5
+      },
+      {
+        "id": "e4731b37ae",
+        "name": "김기표",
+        "amount": 5345417,
+        "count": 3
+      },
+      {
+        "id": "043b204f8d",
+        "name": "박수민",
+        "amount": 4229347,
+        "count": 3
+      },
+      {
+        "id": "53caa72280",
+        "name": "곽규택",
+        "amount": 3958250,
+        "count": 5
+      },
+      {
+        "id": "36930c0a42",
+        "name": "백종헌",
+        "amount": 3836000,
+        "count": 7
+      },
+      {
+        "id": "cab6f57688",
+        "name": "이철규",
+        "amount": 2812447,
+        "count": 8
+      },
+      {
+        "id": "23f2bbe5ef",
+        "name": "정준호",
+        "amount": 2700190,
+        "count": 5
+      },
+      {
+        "id": "5bdcb4bc9f",
+        "name": "박균택",
+        "amount": 2478088,
+        "count": 7
+      },
+      {
+        "id": "5642e294ab",
+        "name": "조은희",
+        "amount": 2212118,
+        "count": 7
+      },
+      {
+        "id": "57621d614f",
+        "name": "김은혜",
+        "amount": 2054926,
+        "count": 2
+      },
+      {
+        "id": "33fae85130",
+        "name": "곽상언",
+        "amount": 2032247,
+        "count": 3
+      },
+      {
+        "id": "7d86e9aec3",
+        "name": "이상휘",
+        "amount": 1932187,
+        "count": 4
+      },
+      {
+        "id": "265c26b05a",
+        "name": "박성훈",
+        "amount": 1861082,
+        "count": 1
+      },
+      {
+        "id": "f21bcc7150",
+        "name": "안도걸",
+        "amount": 1829100,
+        "count": 5
+      }
+    ]
+  },
+  "analyses": {
+    "apartments": [
+      {
+        "id": "7c5996dcb5",
+        "name": "김민전",
+        "amount": 2124000,
+        "count": 4
+      },
+      {
+        "id": "8b851ded5f",
+        "name": "김원이",
+        "amount": 1055000,
+        "count": 4
+      },
+      {
+        "id": "0328981cfa",
+        "name": "박충권",
+        "amount": 3460000,
+        "count": 3
+      },
+      {
+        "id": "d9e184ff4c",
+        "name": "진종오",
+        "amount": 2109143,
+        "count": 3
+      },
+      {
+        "id": "f5aa73a61c",
+        "name": "정일영",
+        "amount": 1826000,
+        "count": 3
+      },
+      {
+        "id": "239a6e6139",
+        "name": "이건태",
+        "amount": 1363000,
+        "count": 3
+      },
+      {
+        "id": "a4050e1d01",
+        "name": "윤종군",
+        "amount": 615700,
+        "count": 3
+      },
+      {
+        "id": "a6cb85aca0",
+        "name": "장동혁",
+        "amount": 541419,
+        "count": 3
+      },
+      {
+        "id": "265c26b05a",
+        "name": "박성훈",
+        "amount": 6998000,
+        "count": 2
+      },
+      {
+        "id": "ef6ee180e1",
+        "name": "박덕흠",
+        "amount": 6182000,
+        "count": 2
+      },
+      {
+        "id": "be924195c0",
+        "name": "서명옥",
+        "amount": 5953000,
+        "count": 2
+      },
+      {
+        "id": "dfae981f92",
+        "name": "주호영",
+        "amount": 4255000,
+        "count": 2
+      },
+      {
+        "id": "3a6c08292d",
+        "name": "안상훈",
+        "amount": 3996000,
+        "count": 2
+      },
+      {
+        "id": "1429d9ed1a",
+        "name": "최은석",
+        "amount": 3190000,
+        "count": 2
+      },
+      {
+        "id": "f507b0e38e",
+        "name": "한기호",
+        "amount": 3011000,
+        "count": 2
+      }
+    ],
+    "stocks": [
+      {
+        "company": "삼성전자",
+        "holdingCount": 52,
+        "holderCount": 44
+      },
+      {
+        "company": "엔비디아",
+        "holdingCount": 45,
+        "holderCount": 36
+      },
+      {
+        "company": "테슬라",
+        "holdingCount": 40,
+        "holderCount": 33
+      },
+      {
+        "company": "애플",
+        "holdingCount": 32,
+        "holderCount": 29
+      },
+      {
+        "company": "카카오",
+        "holdingCount": 22,
+        "holderCount": 19
+      },
+      {
+        "company": "SK하이닉스",
+        "holdingCount": 17,
+        "holderCount": 17
+      },
+      {
+        "company": "NAVER",
+        "holdingCount": 18,
+        "holderCount": 16
+      },
+      {
+        "company": "마이크로소프트",
+        "holdingCount": 20,
+        "holderCount": 15
+      },
+      {
+        "company": "삼성전자보통주",
+        "holdingCount": 16,
+        "holderCount": 13
+      },
+      {
+        "company": "아이온큐",
+        "holdingCount": 16,
+        "holderCount": 13
+      },
+      {
+        "company": "브로드컴",
+        "holdingCount": 15,
+        "holderCount": 13
+      },
+      {
+        "company": "현대차",
+        "holdingCount": 12,
+        "holderCount": 12
+      },
+      {
+        "company": "팔란티어테크",
+        "holdingCount": 12,
+        "holderCount": 11
+      },
+      {
+        "company": "아마존닷컴",
+        "holdingCount": 10,
+        "holderCount": 10
+      },
+      {
+        "company": "NVIDIACORP",
+        "holdingCount": 13,
+        "holderCount": 9
+      },
+      {
+        "company": "알파벳A",
+        "holdingCount": 10,
+        "holderCount": 9
+      },
+      {
+        "company": "두산에너빌리티",
+        "holdingCount": 8,
+        "holderCount": 8
+      },
+      {
+        "company": "코카콜라",
+        "holdingCount": 8,
+        "holderCount": 8
+      },
+      {
+        "company": "알파벳ClassA",
+        "holdingCount": 8,
+        "holderCount": 8
+      },
+      {
+        "company": "LG에너지솔루션",
+        "holdingCount": 8,
+        "holderCount": 7
+      }
+    ],
+    "vehicles": [
+      {
+        "id": "8124689388",
+        "name": "양부남",
+        "amount": 115560,
+        "count": 4
+      },
+      {
+        "id": "dbdd0b9b3c",
+        "name": "윤종오",
+        "amount": 104720,
+        "count": 4
+      },
+      {
+        "id": "496ca2206b",
+        "name": "이인선",
+        "amount": 102008,
+        "count": 4
+      },
+      {
+        "id": "7d86e9aec3",
+        "name": "이상휘",
+        "amount": 87340,
+        "count": 4
+      },
+      {
+        "id": "1f95be45cb",
+        "name": "고동진",
+        "amount": 297309,
+        "count": 3
+      },
+      {
+        "id": "d27d5a0517",
+        "name": "김승원",
+        "amount": 108340,
+        "count": 3
+      },
+      {
+        "id": "b560e0ff66",
+        "name": "박정",
+        "amount": 100700,
+        "count": 3
+      },
+      {
+        "id": "85c62aff27",
+        "name": "권영세",
+        "amount": 100200,
+        "count": 3
+      },
+      {
+        "id": "8266fc36a4",
+        "name": "박희승",
+        "amount": 90360,
+        "count": 3
+      },
+      {
+        "id": "1f25653c8e",
+        "name": "이상식",
+        "amount": 81710,
+        "count": 3
+      },
+      {
+        "id": "36930c0a42",
+        "name": "백종헌",
+        "amount": 81270,
+        "count": 3
+      },
+      {
+        "id": "ab888671b4",
+        "name": "김상훈",
+        "amount": 78900,
+        "count": 3
+      },
+      {
+        "id": "e299bf8bdb",
+        "name": "김선교",
+        "amount": 65240,
+        "count": 3
+      },
+      {
+        "id": "7c5996dcb5",
+        "name": "김민전",
+        "amount": 61348,
+        "count": 3
+      },
+      {
+        "id": "98d3851735",
+        "name": "문대림",
+        "amount": 58829,
+        "count": 3
+      }
+    ],
+    "spouses": [
+      {
+        "id": "57621d614f",
+        "name": "김은혜",
+        "amount": 33442883,
+        "ratio": 96.8
+      },
+      {
+        "id": "0f3d7938ef",
+        "name": "엄태영",
+        "amount": 1265599,
+        "ratio": 95.3
+      },
+      {
+        "id": "8124689388",
+        "name": "양부남",
+        "amount": 12289080,
+        "ratio": 95.1
+      },
+      {
+        "id": "3dad557a08",
+        "name": "이개호",
+        "amount": 2982457,
+        "ratio": 94.3
+      },
+      {
+        "id": "23ed07e2d2",
+        "name": "양문석",
+        "amount": 2174766,
+        "ratio": 93.7
+      },
+      {
+        "id": "87f80e7c43",
+        "name": "김위상",
+        "amount": 2506438,
+        "ratio": 90.4
+      },
+      {
+        "id": "2987896aa6",
+        "name": "강득구",
+        "amount": 2095720,
+        "ratio": 90.3
+      },
+      {
+        "id": "a5329b181b",
+        "name": "황희",
+        "amount": 738730,
+        "ratio": 88.8
+      },
+      {
+        "id": "970872c3ff",
+        "name": "박상혁",
+        "amount": 2754228,
+        "ratio": 88.5
+      },
+      {
+        "id": "1f25653c8e",
+        "name": "이상식",
+        "amount": 6143583,
+        "ratio": 88
+      },
+      {
+        "id": "aee11e42d7",
+        "name": "천준호",
+        "amount": 834816,
+        "ratio": 87.3
+      },
+      {
+        "id": "5642e294ab",
+        "name": "조은희",
+        "amount": 8131274,
+        "ratio": 86
+      },
+      {
+        "id": "10716c15c2",
+        "name": "노종면",
+        "amount": 1440627,
+        "ratio": 85.8
+      },
+      {
+        "id": "33fae85130",
+        "name": "곽상언",
+        "amount": 4712527,
+        "ratio": 85.4
+      },
+      {
+        "id": "1305251607",
+        "name": "서삼석",
+        "amount": 1570952,
+        "ratio": 84.9
+      }
+    ],
+    "overseas": [
+      {
+        "id": "c4754eca38",
+        "name": "안철수",
+        "amount": 5316334,
+        "count": 1
+      },
+      {
+        "id": "96bc2e4208",
+        "name": "이해민",
+        "amount": 3541642,
+        "count": 4
+      },
+      {
+        "id": "89d10c01a4",
+        "name": "나경원",
+        "amount": 311199,
+        "count": 1
+      },
+      {
+        "id": "52b3c5f098",
+        "name": "조정식",
+        "amount": 74296,
+        "count": 1
+      },
+      {
+        "id": "1f25653c8e",
+        "name": "이상식",
+        "amount": 20000,
+        "count": 1
+      },
+      {
+        "id": "67b3adac30",
+        "name": "이성권",
+        "amount": 500,
+        "count": 1
+      }
+    ],
+    "insurance": [
+      {
+        "id": "1f95be45cb",
+        "name": "고동진",
+        "amount": 11707796,
+        "count": 2
+      },
+      {
+        "id": "8124689388",
+        "name": "양부남",
+        "amount": 10039442,
+        "count": 5
+      },
+      {
+        "id": "b560e0ff66",
+        "name": "박정",
+        "amount": 9416956,
+        "count": 3
+      },
+      {
+        "id": "57621d614f",
+        "name": "김은혜",
+        "amount": 8506287,
+        "count": 3
+      },
+      {
+        "id": "c4754eca38",
+        "name": "안철수",
+        "amount": 7109962,
+        "count": 2
+      },
+      {
+        "id": "ef6ee180e1",
+        "name": "박덕흠",
+        "amount": 6049159,
+        "count": 2
+      },
+      {
+        "id": "cc7f7d22ec",
+        "name": "오세희",
+        "amount": 6007642,
+        "count": 3
+      },
+      {
+        "id": "36930c0a42",
+        "name": "백종헌",
+        "amount": 4464210,
+        "count": 5
+      },
+      {
+        "id": "496ca2206b",
+        "name": "이인선",
+        "amount": 3901571,
+        "count": 2
+      },
+      {
+        "id": "239a6e6139",
+        "name": "이건태",
+        "amount": 3727796,
+        "count": 3
+      },
+      {
+        "id": "22de37839d",
+        "name": "최수진",
+        "amount": 3696978,
+        "count": 5
+      },
+      {
+        "id": "08f14cdcd7",
+        "name": "김남근",
+        "amount": 3263761,
+        "count": 4
+      },
+      {
+        "id": "de49667276",
+        "name": "윤상현",
+        "amount": 3229778,
+        "count": 2
+      },
+      {
+        "id": "be924195c0",
+        "name": "서명옥",
+        "amount": 2944124,
+        "count": 2
+      },
+      {
+        "id": "fa7e0223ca",
+        "name": "주진우",
+        "amount": 2689411,
+        "count": 3
+      }
+    ]
+  }
+}
